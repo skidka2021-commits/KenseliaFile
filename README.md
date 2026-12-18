@@ -1,6 +1,6 @@
-# KovexisFile — Smart File Organizer for Windows
+# KenseliaFile — Smart File Organizer for Windows
 
-**KovexisFile** is a fast, safe Windows desktop utility that automatically organizes cluttered folders (Desktop, Downloads, Documents, or any custom folder) with a full **live preview before any file is moved** and one-click **Undo**.
+**KenseliaFile** is a fast, safe Windows desktop utility that automatically organizes cluttered folders (Desktop, Downloads, Documents, or any custom folder) with a full **live preview before any file is moved** and one-click **Undo**.
 
 <img width="1374" height="907" alt="image" src="https://github.com/user-attachments/assets/35caf920-ffe5-4458-a9b7-ce14f4e2b04a" />
 
@@ -8,7 +8,7 @@
 
 ## Download
 
-👉 **[Download KovexisFile Installer (.exe)](https://github.com/skidka2021-commits/KovexisFile/releases/latest)**
+👉 **[Download KenseliaFile Installer (.exe)](https://github.com/skidka2021-commits/KovexisFile/releases/latest)**
 
 > **System requirements:** Windows 10 / 11 (64-bit). Built-in auto-updater checks GitHub Releases directly from Settings.
 
