@@ -35,4 +35,4 @@ If Windows Defender SmartScreen shows *"Windows protected your PC"* on first lau
 
 **KenseliaFile** — розумний органайзер файлів для Windows 10/11 із попереднім переглядом змін перед сортуванням, гнучкими правилами для кожної папки, пошуком дублікатів за SHA-256, журналом відкату (**Undo**) та вбудованим автооновленням.
 
-👉 **[Завантажити інсталятор KovexisFile (.exe)](https://github.com/skidka2021-commits/KenseliaFile/releases/latest)**
+👉 **[Завантажити інсталятор KenseliaFile (.exe)](https://github.com/skidka2021-commits/KenseliaFile/releases/latest)**
