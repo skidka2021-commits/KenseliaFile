@@ -9,7 +9,7 @@
 
 ## Download
 
-👉 **[Download KenseliaFile Installer (.exe)](https://github.com/skidka2021-commits/KovexisFile/releases/latest)**
+👉 **[Download KenseliaFile Installer (.exe)](https://github.com/skidka2021-commits/KenseliaFile/releases/latest)**
 
 > **System requirements:** Windows 10 / 11 (64-bit). Built-in auto-updater checks GitHub Releases directly from Settings.
 
