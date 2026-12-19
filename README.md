@@ -2,7 +2,8 @@
 
 **KenseliaFile** is a fast, safe Windows desktop utility that automatically organizes cluttered folders (Desktop, Downloads, Documents, or any custom folder) with a full **live preview before any file is moved** and one-click **Undo**.
 
-<img width="1374" height="907" alt="image" src="https://github.com/user-attachments/assets/35caf920-ffe5-4458-a9b7-ce14f4e2b04a" />
+<img width="1600" height="975" alt="image" src="https://github.com/user-attachments/assets/d9e5d4d6-d756-468a-ade3-2fd5f5d9ec1c" />
+
 
 
 
